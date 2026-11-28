@@ -1,0 +1,1 @@
+@include('admin.animals.form', ['pageTitle' => 'Tambah Hewan', 'animal' => null, 'formAction' => route('admin.animals.store'), 'formMethod' => 'POST'])

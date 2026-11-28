@@ -1,0 +1,1 @@
+@include('admin.animals.form', ['pageTitle' => 'Edit Data Hewan', 'formAction' => route('admin.animals.update', $animal), 'formMethod' => 'PUT'])
